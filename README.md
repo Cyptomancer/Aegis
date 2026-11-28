@@ -1,5 +1,13 @@
 # AegisTrace Android APK Build Guide
 
+### Quick Note
+
+Download beta release for now it has all necessary build files granted you have the 
+needed build utils.
+
+---
+
+
 This folder contains the complete Gradle & Kotlin Android project wrapping the AegisTrace encrypted forensic dashboard inside a hardened offline Android WebView (`WebViewAssetLoader` + `@JavascriptInterface`).
 
 ## Prerequisites
